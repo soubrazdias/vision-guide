@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Vision Guide</title>
+<meta name="description" content="Rotina diária de exercícios visuais"><meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b57e3"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Vision Guide">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css"></head><body>
+<div id="v"><header class="hero"><div class="w"><div class="top"><span id="ti" style="margin:0;width:34px"></span>Vision Guide</div></div></header></div>
+<nav aria-label="Principal"><div><button data-v="hoje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Hoje</button><button data-v="exs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Exercícios</button><button data-v="prog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V4M19 20V10"/></svg>Progresso</button><button data-v="ajus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg>Ajustes</button></div></nav>
+<div id="p" class="pl" role="dialog" aria-modal="true" aria-label="Exercício" hidden></div>
+<script src="art.js"></script><script src="data.js"></script><script src="app.js"></script>
+<script>navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})</script>
+</body></html>
